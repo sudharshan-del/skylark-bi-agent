@@ -6,9 +6,8 @@ An AI-powered Business Intelligence Agent for **Skylark Drones** that connects d
 ## 🚀 Live Application
 
 🔗 **Live Demo:**  
-https://YOUR-STREAMLIT-APP-URL.streamlit.app/
+https://skylark-bi-agent-xt6b6mr6rkzsthorptyvf6.streamlit.app/
 
-> Replace the URL above with your actual Streamlit Community Cloud URL.
 
 ---
 
